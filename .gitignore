@@ -1,0 +1,8 @@
+/target/
+
+/temp
+/tmp
+
+.vscode/
+
+*.class
